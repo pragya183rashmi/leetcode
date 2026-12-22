@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/pragya183rashmi/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/pragya183rashmi/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/pragya183rashmi/leetcode/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/pragya183rashmi/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pragya183rashmi/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/pragya183rashmi/leetcode/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/pragya183rashmi/leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/pragya183rashmi/leetcode/tree/master/0093-restore-ip-addresses) |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0168-excel-sheet-column-title](https://github.com/pragya183rashmi/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/pragya183rashmi/leetcode/tree/master/0179-largest-number) |
 | [0214-shortest-palindrome](https://github.com/pragya183rashmi/leetcode/tree/master/0214-shortest-palindrome) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/pragya183rashmi/leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/pragya183rashmi/leetcode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/pragya183rashmi/leetcode/tree/master/0120-triangle) |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/pragya183rashmi/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/pragya183rashmi/leetcode/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/pragya183rashmi/leetcode/tree/master/0279-perfect-squares) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/pragya183rashmi/leetcode/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/pragya183rashmi/leetcode/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/pragya183rashmi/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/pragya183rashmi/leetcode/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/pragya183rashmi/leetcode/tree/master/0164-maximum-gap) |
@@ -453,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pragya183rashmi/leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/pragya183rashmi/leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/pragya183rashmi/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Database
@@ -608,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 | [0720-longest-word-in-dictionary](https://github.com/pragya183rashmi/leetcode/tree/master/0720-longest-word-in-dictionary) |
 ## 0-1 Knapsack
 |  |
@@ -621,4 +627,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/pragya183rashmi/leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
