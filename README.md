@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/pragya183rashmi/leetcode/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/pragya183rashmi/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/pragya183rashmi/leetcode/tree/master/1518-water-bottles) |
+| [1952-three-divisors](https://github.com/pragya183rashmi/leetcode/tree/master/1952-three-divisors) |
 | [2544-alternating-digit-sum](https://github.com/pragya183rashmi/leetcode/tree/master/2544-alternating-digit-sum) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/pragya183rashmi/leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/pragya183rashmi/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -559,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/pragya183rashmi/leetcode/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/pragya183rashmi/leetcode/tree/master/1952-three-divisors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/pragya183rashmi/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Rolling Hash
 |  |
@@ -573,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/pragya183rashmi/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/pragya183rashmi/leetcode/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/pragya183rashmi/leetcode/tree/master/1952-three-divisors) |
 ## Primality Test
 |  |
 | ------- |
@@ -581,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/pragya183rashmi/leetcode/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/pragya183rashmi/leetcode/tree/master/1952-three-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
@@ -642,4 +646,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/pragya183rashmi/leetcode/tree/master/0139-word-break) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/pragya183rashmi/leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
