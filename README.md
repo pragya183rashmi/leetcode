@@ -519,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/pragya183rashmi/leetcode/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/pragya183rashmi/leetcode/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/pragya183rashmi/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+| [1890-the-latest-login-in-2020](https://github.com/pragya183rashmi/leetcode/tree/master/1890-the-latest-login-in-2020) |
 | [1907-count-salary-categories](https://github.com/pragya183rashmi/leetcode/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/pragya183rashmi/leetcode/tree/master/1934-confirmation-rate) |
 | [1965-employees-with-missing-information](https://github.com/pragya183rashmi/leetcode/tree/master/1965-employees-with-missing-information) |
