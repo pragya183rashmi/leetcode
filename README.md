@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pragya183rashmi/leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/pragya183rashmi/leetcode/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/pragya183rashmi/leetcode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/pragya183rashmi/leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/pragya183rashmi/leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/pragya183rashmi/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/pragya183rashmi/leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/pragya183rashmi/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/pragya183rashmi/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0463-island-perimeter](https://github.com/pragya183rashmi/leetcode/tree/master/0463-island-perimeter) |
 | [0766-toeplitz-matrix](https://github.com/pragya183rashmi/leetcode/tree/master/0766-toeplitz-matrix) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/pragya183rashmi/leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pragya183rashmi/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/pragya183rashmi/leetcode/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/pragya183rashmi/leetcode/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/pragya183rashmi/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/pragya183rashmi/leetcode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/pragya183rashmi/leetcode/tree/master/0463-island-perimeter) |
@@ -673,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/pragya183rashmi/leetcode/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pragya183rashmi/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pragya183rashmi/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/pragya183rashmi/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/pragya183rashmi/leetcode/tree/master/0463-island-perimeter) |
 ## Binary Tree
 |  |
@@ -725,4 +729,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pragya183rashmi/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/pragya183rashmi/leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
